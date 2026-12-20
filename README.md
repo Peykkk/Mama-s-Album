@@ -1,11 +1,10 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 
-  <h1>Built with AI Studio</h2>
+  <h1>Mama's Album</h2>
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+  <p>Mama's Album is actually for my mother. It should allow her to upload photos and categorize them by year.</p>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <a href="[https://aistudio.google.com/apps](https://mamasalbum.ai.studio/)">Try it now and share with your friends families!</a>
 
 </div>
